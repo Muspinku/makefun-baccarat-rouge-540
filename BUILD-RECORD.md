@@ -25,4 +25,4 @@ jasmine sambac 2, safranal 1, oakmoss 1 (14/8/6/3/3/2/2/1/1). Maceration:
   (12/10/7/3/3/2/1/1/1) and from the Sauvage table.
 - The builder stopped at a system flag after the repository was created;
   the finisher wrote the files.
-- commit SHA: (diisi parent setelah commit pertama)
+- commit SHA: 290d7d3092b04612a60f1671ce45e1e023c1a3fd
